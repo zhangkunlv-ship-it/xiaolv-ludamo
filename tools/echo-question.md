@@ -218,7 +218,7 @@
 ## 六、去重（必须走脚本）
 
 ```bash
-M=memory/memory.py
+M=~/.dsh/skills/xiaolv-ludamo-skill/memory/memory.py
 
 # 问之前查
 python3 $M ask --user default --check "货是不是你自己的？"

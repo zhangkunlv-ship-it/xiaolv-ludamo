@@ -36,7 +36,7 @@ TIMELINE.md   只追加的流水（永不覆盖）
 asked.json    问过的、答过的
 ```
 
-脚本位置：`memory/memory.py`。
+脚本位置：`~/.dsh/skills/xiaolv-ludamo-skill/memory/memory.py`。
 想换存放位置：设环境变量 `LUDAMO_HOME=/your/path`。
 
 ### PROFILE.md 的七个段
@@ -72,7 +72,7 @@ asked.json    问过的、答过的
 ## 三、怎么落档（命令）
 
 ```bash
-M=memory/memory.py
+M=~/.dsh/skills/xiaolv-ludamo-skill/memory/memory.py
 
 # 业务事实
 python3 $M remember --user default --kind biz --text "做跨境半年，货是别人的" --date 2026-11-24
@@ -168,7 +168,7 @@ python3 $M stat --user default
 python3 $M pack --out /tmp/xiaolv-ludamo-skill-clean
 
 # 删除某个人的全部档案
-rm -rf <skill-dir>/memory/users/<user-id>
+rm -rf ~/.dsh/skills/xiaolv-ludamo-skill/memory/users/<user-id>
 ```
 
 ---
